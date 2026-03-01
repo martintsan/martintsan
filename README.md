@@ -14,13 +14,10 @@ Hi there 👋. I am a seasoned software developer with over a decade of experien
 
 <br />
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=martintsan&count_private=true&show_icons=true&theme=transparent" />
+<img src="[![GitHub Streak](https://streak-stats.demolab.com/?user=martintsan)](https://git.io/streak-stats)" />
 </p>
 
 <p align="center">
-    <a href="./images/martin-wechatqr.jpg" target="_blank" alt="WeChat" title="WeChat">
-        <img src="./images/wechat.svg" width="28px"/>
-    </a>&emsp;
     <a href="https://www.linkedin.com/in/martintsan" target="_blank" alt="LinkedIn" title="LinkedIn">
         <img src="./images/linkedin.svg" width="28px"/>
     </a>&emsp;
