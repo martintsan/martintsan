@@ -118,3 +118,9 @@ Browser-based tool for recording professional course videos with slides, webcam,
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
+
+## Experience
+
+🏢 **TheNetCircle** · **Wanxiang Blockchain** · **JD.com** · **DiningCity**
+
+🎓 Part-time instructor at **Le Wagon**
