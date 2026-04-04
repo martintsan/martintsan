@@ -50,3 +50,9 @@
         </picture>
     </a>
 </p>
+
+---
+
+## About
+
+I'm an AI-native engineer who believes technology should serve everyone, not just developers. With 10+ years of experience across full-stack development, blockchain, and Web3, I now focus on helping non-technical people master the tools and methods of this AI era.
