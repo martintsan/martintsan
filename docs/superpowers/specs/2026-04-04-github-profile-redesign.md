@@ -135,10 +135,8 @@ Use shields.io badges or simple text/image badges for the tech stack pills. Each
 - `images/globe-light.svg` — Website icon for light theme
 - Light/dark variants for existing icons (linkedin, zhihu, juejin)
 
-### Kept as-is:
-- `images/martin-wechatqr.jpg` — Not displayed but preserved
-- `images/bilibili.svg` — Not linked but preserved
-
-### Can be removed (optional):
+### Removed:
+- `images/bilibili.svg` — No longer used
+- `images/wechat.svg` — No longer used
+- `images/martin-wechatqr.jpg` — No longer used
 - `images/code.gif` — No longer used in layout
-- `images/wechat.svg` — No longer used in layout
