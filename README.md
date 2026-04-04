@@ -11,42 +11,42 @@
         <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./images/x-dark.svg">
             <source media="(prefers-color-scheme: light)" srcset="./images/x-light.svg">
-            <img src="./images/x-light.svg" width="28px" alt="X"/>
+            <img src="./images/x-light.svg" width="22px" alt="X"/>
         </picture>
     </a>&emsp;
     <a href="https://www.linkedin.com/in/martintsan" target="_blank" title="LinkedIn">
         <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./images/linkedin-dark.svg">
             <source media="(prefers-color-scheme: light)" srcset="./images/linkedin-light.svg">
-            <img src="./images/linkedin-light.svg" width="28px" alt="LinkedIn"/>
+            <img src="./images/linkedin-light.svg" width="22px" alt="LinkedIn"/>
         </picture>
     </a>&emsp;
     <a href="https://medium.com/@nfzhde" target="_blank" title="Medium">
         <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./images/medium-dark.svg">
             <source media="(prefers-color-scheme: light)" srcset="./images/medium-light.svg">
-            <img src="./images/medium-light.svg" width="28px" alt="Medium"/>
+            <img src="./images/medium-light.svg" width="22px" alt="Medium"/>
         </picture>
     </a>&emsp;
     <a href="https://ningfu.dev/" target="_blank" title="Website">
         <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./images/globe-dark.svg">
             <source media="(prefers-color-scheme: light)" srcset="./images/globe-light.svg">
-            <img src="./images/globe-light.svg" width="28px" alt="Website"/>
+            <img src="./images/globe-light.svg" width="22px" alt="Website"/>
         </picture>
     </a>&emsp;
     <a href="https://www.zhihu.com/people/martinnett" target="_blank" title="Zhihu">
         <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./images/zhihu-dark.svg">
             <source media="(prefers-color-scheme: light)" srcset="./images/zhihu-light.svg">
-            <img src="./images/zhihu-light.svg" width="28px" alt="Zhihu"/>
+            <img src="./images/zhihu-light.svg" width="22px" alt="Zhihu"/>
         </picture>
     </a>&emsp;
     <a href="https://juejin.cn/user/3781967736474477" target="_blank" title="Juejin">
         <picture>
             <source media="(prefers-color-scheme: dark)" srcset="./images/juejin-dark.svg">
             <source media="(prefers-color-scheme: light)" srcset="./images/juejin-light.svg">
-            <img src="./images/juejin-light.svg" width="28px" alt="Juejin"/>
+            <img src="./images/juejin-light.svg" width="22px" alt="Juejin"/>
         </picture>
     </a>
 </p>
