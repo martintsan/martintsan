@@ -56,3 +56,34 @@
 ## About
 
 I'm an AI-native engineer who believes technology should serve everyone, not just developers. With 10+ years of experience across full-stack development, blockchain, and Web3, I now focus on helping non-technical people master the tools and methods of this AI era.
+
+## Projects
+
+<table>
+<tr>
+<td width="33%" valign="top">
+
+### [X-Image](https://github.com/martintsan/X-Image)
+Self-hosted AI image generation — "WordPress but for AI images." Supports text-to-image, image-to-image, and inpainting.
+
+![Open Source](https://img.shields.io/badge/Open_Source-blue?style=flat-square)
+
+</td>
+<td width="33%" valign="top">
+
+### [Memoher](https://www.memoher.com/)
+AI companion with persistent memory and evolving relationships, inspired by the movie *Her*.
+
+![Product](https://img.shields.io/badge/Product-green?style=flat-square)
+
+</td>
+<td width="33%" valign="top">
+
+### [SlideStage](https://www.slidestage.app/)
+Browser-based tool for recording professional course videos with slides, webcam, and annotations.
+
+![Product](https://img.shields.io/badge/Product-green?style=flat-square)
+
+</td>
+</tr>
+</table>
