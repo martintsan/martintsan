@@ -2,8 +2,6 @@
     <img align="right" src="https://komarev.com/ghpvc/?username=martintsan&label=Visitors&color=brightgreen&style=flat-square&logo=github" alt="github-visitors" />
 </a>
 
----
-
 ## About
 
 I'm an AI-native engineer who believes technology should serve everyone, not just developers. With 10+ years of experience across full-stack development, blockchain, and Web3, I now focus on helping non-technical people master the tools and methods of this AI era.
@@ -38,9 +36,3 @@ I'm an AI-native engineer who believes technology should serve everyone, not jus
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
 ![Obsidian](https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&logo=obsidian&logoColor=white)
-
-## Experience
-
-🏢 **TheNetCircle** · **Wanxiang Blockchain** · **JD.com** · **DiningCity**
-
-🎓 Part-time instructor at **Le Wagon**
